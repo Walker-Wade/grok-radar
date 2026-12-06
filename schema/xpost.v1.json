@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://grok-radar.local/schema/xpost.v1.json",
+  "title": "xpost.v1",
+  "description": "Shared post document for grok-radar and x-post-simulator. Day 1-3 accepts only synthetic posts: synthetic must be true and ids use the syn_ prefix. Do not store other people's posts in this repository.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "author_id",
+    "author_handle",
+    "text",
+    "created_at",
+    "lang",
+    "conversation_id",
+    "in_reply_to_id",
+    "synthetic",
+    "topic",
+    "public_metrics"
+  ],
+  "properties": {
+    "schema_version": { "const": "xpost.v1" },
+    "id": { "type": "string", "pattern": "^syn_[a-z0-9_]{1,64}$" },
+    "author_id": { "type": "string", "pattern": "^syn_[a-z0-9_]{1,40}$" },
+    "author_handle": { "type": "string", "pattern": "^[a-z0-9_]{1,30}$" },
+    "text": { "type": "string", "minLength": 1, "maxLength": 500 },
+    "created_at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$" },
+    "lang": { "type": "string", "pattern": "^[a-z]{2}$" },
+    "conversation_id": { "type": "string", "pattern": "^syn_[a-z0-9_]{1,40}$" },
+    "in_reply_to_id": {
+      "anyOf": [
+        { "type": "null" },
+        { "type": "string", "pattern": "^syn_[a-z0-9_]{1,64}$" }
+      ]
+    },
+    "synthetic": { "const": true },
+    "topic": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 60 },
+    "public_metrics": { "$ref": "#/$defs/metrics" }
+  },
+  "$defs": {
+    "metrics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["likes", "reposts", "replies", "quotes", "bookmarks"],
+      "properties": {
+        "likes": { "type": "integer", "minimum": 0 },
+        "reposts": { "type": "integer", "minimum": 0 },
+        "replies": { "type": "integer", "minimum": 0 },
+        "quotes": { "type": "integer", "minimum": 0 },
+        "bookmarks": { "type": "integer", "minimum": 0 }
+      }
+    }
+  }
+}

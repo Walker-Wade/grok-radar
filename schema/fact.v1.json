@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://grok-radar.local/schema/fact.v1.json",
+  "title": "radar.fact.v1",
+  "description": "One reviewed fact. example-w01 freezes W01. A later W50 export uses the same shape with week W50 and is not stored in this repository until it is reviewed and small.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "week",
+    "review_status",
+    "text",
+    "confidence",
+    "supporting_post_ids",
+    "observation_id"
+  ],
+  "properties": {
+    "schema_version": { "const": "radar.fact.v1" },
+    "id": { "type": "string", "pattern": "^fact_[a-z0-9_]{1,64}$" },
+    "week": { "type": "string", "pattern": "^W(0[1-9]|[1-4][0-9]|5[0-3])$" },
+    "review_status": { "enum": ["reviewed", "unreviewed"] },
+    "text": { "type": "string", "minLength": 1, "maxLength": 500 },
+    "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+    "supporting_post_ids": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "items": { "type": "string", "pattern": "^syn_[a-z0-9_]{1,64}$" }
+    },
+    "observation_id": { "type": "string", "pattern": "^obs_[a-f0-9]{16}$" }
+  }
+}

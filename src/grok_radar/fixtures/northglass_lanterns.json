@@ -1,0 +1,86 @@
+{
+  "topic": "northglass-lanterns",
+  "question": "What is the status of the Northglass lantern trial, and what is still unresolved?",
+  "posts": [
+    {
+      "schema_version": "xpost.v1",
+      "id": "syn_northglass_001",
+      "author_id": "syn_user_ada",
+      "author_handle": "ada_northglass",
+      "text": "Northglass tried the river lanterns at dusk. The current took three of them under the bridge and the trial log called that a pass.",
+      "created_at": "2026-06-01T15:00:00Z",
+      "lang": "en",
+      "conversation_id": "syn_conv_lanterns",
+      "in_reply_to_id": null,
+      "synthetic": true,
+      "topic": "northglass-lanterns",
+      "public_metrics": {
+        "likes": 18,
+        "reposts": 3,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 1
+      }
+    },
+    {
+      "schema_version": "xpost.v1",
+      "id": "syn_northglass_002",
+      "author_id": "syn_user_bem",
+      "author_handle": "bem_locks",
+      "text": "If the lantern trial passes, the lockkeepers want the Friday window, not Saturday. Saturday is already the grain boats.",
+      "created_at": "2026-06-01T15:10:00Z",
+      "lang": "en",
+      "conversation_id": "syn_conv_lanterns",
+      "in_reply_to_id": "syn_northglass_001",
+      "synthetic": true,
+      "topic": "northglass-lanterns",
+      "public_metrics": {
+        "likes": 7,
+        "reposts": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0
+      }
+    },
+    {
+      "schema_version": "xpost.v1",
+      "id": "syn_northglass_003",
+      "author_id": "syn_user_cio",
+      "author_handle": "cio_glass",
+      "text": "The glass guild can blow forty more globes by Thursday. We will not stamp them as festival ware until the bridge test is repeated.",
+      "created_at": "2026-06-01T15:20:00Z",
+      "lang": "en",
+      "conversation_id": "syn_conv_lanterns",
+      "in_reply_to_id": "syn_northglass_001",
+      "synthetic": true,
+      "topic": "northglass-lanterns",
+      "public_metrics": {
+        "likes": 11,
+        "reposts": 2,
+        "replies": 0,
+        "quotes": 1,
+        "bookmarks": 2
+      }
+    },
+    {
+      "schema_version": "xpost.v1",
+      "id": "syn_northglass_004",
+      "author_id": "syn_user_dory",
+      "author_handle": "dory_pilot",
+      "text": "I rowed behind the three lanterns. They stayed lit. That is the whole observation.",
+      "created_at": "2026-06-01T15:30:00Z",
+      "lang": "en",
+      "conversation_id": "syn_conv_lanterns",
+      "in_reply_to_id": null,
+      "synthetic": true,
+      "topic": "northglass-lanterns",
+      "public_metrics": {
+        "likes": 4,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "facts": [
+    {
+      "confidence": 1.0,
+      "id": "fact_w01_001",
+      "observation_id": "obs_dcb68a3130ed6b0c",
+      "review_status": "reviewed",
+      "schema_version": "radar.fact.v1",
+      "supporting_post_ids": [
+        "syn_northglass_001"
+      ],
+      "text": "Northglass tried the river lanterns at dusk. The current took three of them under the bridge and the trial log called that a pass.",
+      "week": "W01"
+    },
+    {
+      "confidence": 0.61,
+      "id": "fact_w01_002",
+      "observation_id": "obs_dcb68a3130ed6b0c",
+      "review_status": "reviewed",
+      "schema_version": "radar.fact.v1",
+      "supporting_post_ids": [
+        "syn_northglass_003"
+      ],
+      "text": "The glass guild can blow forty more globes by Thursday. We will not stamp them as festival ware until the bridge test is repeated.",
+      "week": "W01"
+    },
+    {
+      "confidence": 0.39,
+      "id": "fact_w01_003",
+      "observation_id": "obs_dcb68a3130ed6b0c",
+      "review_status": "reviewed",
+      "schema_version": "radar.fact.v1",
+      "supporting_post_ids": [
+        "syn_northglass_002"
+      ],
+      "text": "If the lantern trial passes, the lockkeepers want the Friday window, not Saturday. Saturday is already the grain boats.",
+      "week": "W01"
+    },
+    {
+      "confidence": 0.22,
+      "id": "fact_w01_004",
+      "observation_id": "obs_dcb68a3130ed6b0c",
+      "review_status": "reviewed",
+      "schema_version": "radar.fact.v1",
+      "supporting_post_ids": [
+        "syn_northglass_004"
+      ],
+      "text": "I rowed behind the three lanterns. They stayed lit. That is the whole observation.",
+      "week": "W01"
+    }
+  ],
+  "observation": {
+    "adapter": "mock",
+    "claims": [
+      {
+        "confidence": 1.0,
+        "id": "claim_1",
+        "supporting_post_ids": [
+          "syn_northglass_001"
+        ],
+        "text": "Northglass tried the river lanterns at dusk. The current took three of them under the bridge and the trial log called that a pass."
+      },
+      {
+        "confidence": 0.61,
+        "id": "claim_2",
+        "supporting_post_ids": [
+          "syn_northglass_003"
+        ],
+        "text": "The glass guild can blow forty more globes by Thursday. We will not stamp them as festival ware until the bridge test is repeated."
+      },
+      {
+        "confidence": 0.39,
+        "id": "claim_3",
+        "supporting_post_ids": [
+          "syn_northglass_002"
+        ],
+        "text": "If the lantern trial passes, the lockkeepers want the Friday window, not Saturday. Saturday is already the grain boats."
+      },
+      {
+        "confidence": 0.22,
+        "id": "claim_4",
+        "supporting_post_ids": [
+          "syn_northglass_004"
+        ],
+        "text": "I rowed behind the three lanterns. They stayed lit. That is the whole observation."
+      }
+    ],
+    "cost_usd": "0.000000",
+    "created_at": "2026-06-01T15:30:00Z",
+    "id": "obs_dcb68a3130ed6b0c",
+    "model": "mock-heuristic-v1",
+    "post_ids": [
+      "syn_northglass_001",
+      "syn_northglass_002",
+      "syn_northglass_003",
+      "syn_northglass_004"
+    ],
+    "probe_id": "probe_dcb68a3130ed",
+    "question": "What is the status of the Northglass lantern trial, and what is still unresolved?",
+    "review_status": "reviewed",
+    "schema_version": "radar.observation.v1",
+    "summary": "4 synthetic posts on northglass-lanterns. Highest like count is 18 from @ada_northglass: Northglass tried the river lanterns at dusk. The current took three of them under the bridge and the trial log called that a pass. Unresolved in posts by @cio_glass, @bem_locks.",
+    "synthetic_only": true,
+    "topic": "northglass-lanterns",
+    "week": "W01"
+  },
+  "posts": [
+    {
+      "author_handle": "ada_northglass",
+      "author_id": "syn_user_ada",
+      "conversation_id": "syn_conv_lanterns",
+      "created_at": "2026-06-01T15:00:00Z",
+      "id": "syn_northglass_001",
+      "in_reply_to_id": null,
+      "lang": "en",
+      "public_metrics": {
+        "bookmarks": 1,
+        "likes": 18,
+        "quotes": 0,
+        "replies": 2,
+        "reposts": 3
+      },
+      "schema_version": "xpost.v1",
+      "synthetic": true,
+      "text": "Northglass tried the river lanterns at dusk. The current took three of them under the bridge and the trial log called that a pass.",
+      "topic": "northglass-lanterns"
+    },
+    {
+      "author_handle": "bem_locks",
+      "author_id": "syn_user_bem",
+      "conversation_id": "syn_conv_lanterns",
+      "created_at": "2026-06-01T15:10:00Z",
+      "id": "syn_northglass_002",
+      "in_reply_to_id": "syn_northglass_001",
+      "lang": "en",
+      "public_metrics": {
+        "bookmarks": 0,
+        "likes": 7,
+        "quotes": 0,
+        "replies": 0,
+        "reposts": 1
+      },
+      "schema_version": "xpost.v1",
+      "synthetic": true,
+      "text": "If the lantern trial passes, the lockkeepers want the Friday window, not Saturday. Saturday is already the grain boats.",
+      "topic": "northglass-lanterns"
+    },
+    {
+      "author_handle": "cio_glass",
+      "author_id": "syn_user_cio",
+      "conversation_id": "syn_conv_lanterns",
+      "created_at": "2026-06-01T15:20:00Z",
+      "id": "syn_northglass_003",
+      "in_reply_to_id": "syn_northglass_001",
+      "lang": "en",
+      "public_metrics": {
+        "bookmarks": 2,
+        "likes": 11,
+        "quotes": 1,
+        "replies": 0,
+        "reposts": 2
+      },
+      "schema_version": "xpost.v1",
+      "synthetic": true,
+      "text": "The glass guild can blow forty more globes by Thursday. We will not stamp them as festival ware until the bridge test is repeated.",
+      "topic": "northglass-lanterns"
+    },
+    {
+      "author_handle": "dory_pilot",
+      "author_id": "syn_user_dory",
+      "conversation_id": "syn_conv_lanterns",
+      "created_at": "2026-06-01T15:30:00Z",
+      "id": "syn_northglass_004",
+      "in_reply_to_id": null,
+      "lang": "en",
+      "public_metrics": {
+        "bookmarks": 0,
+        "likes": 4,
+        "quotes": 0,
+        "replies": 0,
+        "reposts": 0
+      },
+      "schema_version": "xpost.v1",
+      "synthetic": true,
+      "text": "I rowed behind the three lanterns. They stayed lit. That is the whole observation.",
+      "topic": "northglass-lanterns"
+    }
+  ],
+  "review_status": "reviewed",
+  "schema_versions": {
+    "fact": "radar.fact.v1",
+    "observation": "radar.observation.v1",
+    "post": "xpost.v1"
+  },
+  "share_version": "example-w01",
+  "week": "W01"
+}
